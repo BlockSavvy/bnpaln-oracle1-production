@@ -1,0 +1,23 @@
+# bnPALN Oracle 1 Configuration - Coinbase/Kraken Price Feeds
+
+[oracle]
+id = "oracle1"
+name = "Oracle 1 (Coinbase/Kraken)"
+port = 8080
+update_interval = 30
+consensus_threshold = 0.02
+
+[price_feeds]
+sources = ["coinbase", "kraken", "gemini", "bitfinex"]
+weights = [0.4, 0.3, 0.2, 0.1]
+timeout = 10
+
+[monitoring]
+health_check_interval = 30
+log_level = "info"
+metrics_enabled = true
+
+[deployment]
+app_name = "bnpaln-oracle1"
+region = "nyc1"
+environment = "production"
